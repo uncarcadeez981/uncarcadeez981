@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hey there, I'm uncarcadeez981 👋
 
-<!--
-**uncarcadeez981/uncarcadeez981** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Crafting small web tools, micro-SaaS experiments, and automation scripts. Based in Australia.
 
-Here are some ideas to get you started:
+<details>
+<summary><b>About me</b></summary>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- rewrites it once, then leaves it alone
+- reach me at **@uncarcadeez981** on GitHub
+- reading docs more than books lately
+
+<p align="center">
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=uncarcadeez981&hide_border=true&theme=merko" alt="Commit streak" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=uncarcadeez981&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=merko" alt="uncarcadeez981 GitHub stats" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-2dd4bf?style=for-the-badge&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/SQLite-2dd4bf?style=for-the-badge&logoColor=white" alt="SQLite" /> <img src="https://img.shields.io/badge/FastAPI-2dd4bf?style=for-the-badge&logoColor=white" alt="FastAPI" />
+</p>
+
+</details>
+
+<sub>Open to interesting conversations and collabs.</sub>
